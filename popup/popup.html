@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WhatsApp Auto Reply Bot — Settings</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    <!-- Header -->
+    <div class="popup-header">
+      <div class="popup-logo">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        </svg>
+        <span>WhatsApp Bot</span>
+      </div>
+      <div class="popup-badge" id="status-badge">
+        <span class="badge-dot"></span>
+        <span class="badge-text">Not configured</span>
+      </div>
+    </div>
+
+    <!-- API Key Section -->
+    <div class="popup-section">
+      <label class="popup-label" for="api-key">NVIDIA NIM API Key</label>
+      <div class="input-wrapper">
+        <input
+          type="password"
+          id="api-key"
+          class="popup-input"
+          placeholder="nvapi-..."
+          spellcheck="false"
+          autocomplete="off"
+        />
+        <button class="toggle-visibility" id="toggle-key" title="Show/hide key">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="eye-icon">
+            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+        </button>
+      </div>
+      <p class="popup-hint">
+        Get your free key at <a href="https://build.nvidia.com" target="_blank" rel="noopener">build.nvidia.com</a>
+      </p>
+    </div>
+
+    <!-- Model Selection -->
+    <div class="popup-section">
+      <label class="popup-label" for="model-select">AI Model</label>
+      <select id="model-select" class="popup-select">
+        <option value="meta/llama-3.3-70b-instruct">Llama 3.3 70B Instruct (Recommended)</option>
+        <option value="nvidia/llama-3.3-nemotron-super-49b-v1">Llama 3.3 Nemotron Super 49B</option>
+        <option value="deepseek-ai/deepseek-r1-distill-llama-70b">DeepSeek R1 Distill 70B</option>
+        <option value="meta/llama-3.1-8b-instruct">Llama 3.1 8B Instruct (Faster)</option>
+      </select>
+    </div>
+
+    <!-- Save Button -->
+    <button class="popup-save" id="save-btn">
+      <span class="save-text">Save Configuration</span>
+      <span class="save-check" id="save-check">✓ Saved Successfully</span>
+    </button>
+
+    <!-- Test Connection -->
+    <button class="popup-test" id="test-btn">
+      Test API Connection
+    </button>
+    <div class="test-result" id="test-result"></div>
+
+    <!-- Footer -->
+    <div class="popup-footer">
+      <p>Replies are AI-generated and never auto-sent.<br/>You always review before sending.</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
+<!-- Updated: 2026-12-02 18:40:57 -->
+<!-- Updated: 2026-12-02 18:40:58 -->
+<!-- Updated: 2026-12-02 18:40:59 -->
+<!-- Updated: 2026-12-02 18:41:01 -->
+<!-- Updated: 2026-12-02 18:41:11 -->
+<!-- Updated: 2026-12-02 18:41:12 -->
+<!-- Updated: 2026-12-02 18:41:15 -->
+<!-- Updated: 2026-12-02 18:41:18 -->
+<!-- Updated: 2026-12-02 18:41:24 -->
+<!-- Updated: 2026-12-02 18:41:24 -->
+<!-- Updated: 2026-12-02 18:41:26 -->
+<!-- Updated: 2026-12-02 18:41:27 -->
